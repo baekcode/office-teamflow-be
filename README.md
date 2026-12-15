@@ -14,14 +14,14 @@ office-teamflow 백엔드. Spring Boot 기반 REST + STOMP(WebSocket) 서버.
 
 ### 명령
 ```bash
-cd backend/office-teamflow-be
+# 저장소 루트(office-teamflow-be)에서 실행
 ./gradlew bootRun     # http://localhost:8080, 기본 프로필 local
 ./gradlew test        # test 프로필로 단위·통합 테스트 실행
 ```
 
 - H2 콘솔(local): http://localhost:8080/h2-console
   - JDBC URL `jdbc:h2:file:./data/teamflow`, 사용자 `sa`, 비밀번호 없음
-  - DB 파일은 `backend/office-teamflow-be/data/`에 생긴다(git 제외).
+  - DB 파일은 저장소 루트의 `data/`에 생긴다(git 제외).
 
 ## 설정
 
@@ -43,7 +43,7 @@ cd backend/office-teamflow-be
 ## 폴더 구조
 
 ```
-backend/office-teamflow-be/
+office-teamflow-be/
 ├─ build.gradle, settings.gradle, gradlew, gradle/wrapper/
 └─ src/
    ├─ main/
@@ -82,7 +82,7 @@ backend/office-teamflow-be/
 | `/user/queue/errors` | 서버 → 보낸 세션에만 | `ErrorMessage` |
 
 ### 페이로드
-프론트 `src/types/events.ts`와 이 표가 1:1로 맞아야 한다.
+프론트([office-teamflow-fe](https://github.com/baekcode/office-teamflow-fe)) `src/types/events.ts`와 이 표가 1:1로 맞아야 한다.
 
 | 타입 | 필드 | Java 타입 | TS 타입 | 설명 |
 |---|---|---|---|---|

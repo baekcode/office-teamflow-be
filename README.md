@@ -2,7 +2,7 @@
 
 office-teamflow 백엔드. Spring Boot 기반 REST + STOMP(WebSocket) 서버.
 
-- Java 21 (Gradle toolchain), Spring Boot 3.5.16, Gradle Wrapper 9.9.4
+- Java 21, Spring Boot 3.5.16, Gradle Wrapper 9.9.4
 - Spring WebSocket + STOMP (SockJS 폴백), Simple Broker
 - Spring Data JPA + H2
 

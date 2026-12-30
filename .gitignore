@@ -2,6 +2,11 @@
 build/
 data/
 !gradle/wrapper/gradle-wrapper.jar
-*.iml
 out/
 bin/
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+.vscode/

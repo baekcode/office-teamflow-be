@@ -1,5 +1,6 @@
 package com.teamflow.global.error;
 
+/** STOMP /user/queue/errors로 보내는 ErrorMessage.code 값. */
 public enum StompErrorCode {
     /** Bean Validation 실패 (예: nonce 비어 있음) */
     VALIDATION_FAILED,
